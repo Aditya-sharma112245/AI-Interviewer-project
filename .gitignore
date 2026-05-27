@@ -9,6 +9,7 @@ __pycache__/
 # Local data & session stores
 sessions/
 chroma_store/
+*.pdf
 
 # IDE files
 .vscode/
