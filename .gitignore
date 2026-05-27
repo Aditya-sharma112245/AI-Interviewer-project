@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files (sensitive API keys)
+.env
+
+# Local data & session stores
+sessions/
+chroma_store/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
